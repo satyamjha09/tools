@@ -1,0 +1,5 @@
+{
+  "name": "Timezone-Aware Date Range Picker",
+  "description": "A robust, accessible, and timezone-safe date and time range picker built from scratch with React, Tailwind, and native Intl APIs. Handles DST, complex constraints, and keyboard-first workflows.",
+  "requestFramePermissions": []
+}
